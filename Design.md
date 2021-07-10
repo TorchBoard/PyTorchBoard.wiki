@@ -32,11 +32,6 @@ The user will have the following options:
 - Connect the API via a custom Ngrok
 - Don't use Ngrok at all 
 
-## Server ideas
-
-1. Automatically select log file
-2. Provide possibility to use custom ngrok or non grok at all
-
 # Front-End
 
 The logged metrics need to be drawn using some kind of front-end with other chart libraries. Maybe React?
